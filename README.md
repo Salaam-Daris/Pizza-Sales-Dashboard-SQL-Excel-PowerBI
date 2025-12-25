@@ -89,11 +89,11 @@ I used **SQL for querying and validating data**, **Excel for analysis and dashbo
 
 ## 🛠️ Tools Used
 
-SQL
+**SQL** – Basic querying for data extraction and validation (SELECT, WHERE, GROUP BY)
 
-Microsoft Excel
+**Microsoft Excel** – Data cleaning, preparation, analysis, and dashboard creation
 
-Power BI
+**Power BI Desktop** - For Reports creation
 
 ## 📷 Project Screenshots
 
@@ -102,6 +102,13 @@ Power BI
 🟣 Power BI Sales Performance Report – Interactive time and category analysis
 
 🟣 Power BI Best & Worst Sellers Report – Product-level performance insights
+
+![Dashboard Screenshot](https://github.com/Salaam-Daris/Pizza-Sales-Dashboard-SQL-Excel-PowerBI/blob/main/PizzaSalesDashboard.PNG)
+
+![Dashboard Screenshot](https://github.com/Salaam-Daris/Pizza-Sales-Dashboard-SQL-Excel-PowerBI/blob/main/PizzaSalesReport1.PNG)
+
+![Dashboard Screenshot](https://github.com/Salaam-Daris/Pizza-Sales-Dashboard-SQL-Excel-PowerBI/blob/main/PizzaSalesReport2.PNG)
+
 
 ## 🚀 Conclusion
 
